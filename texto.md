@@ -3,6 +3,6 @@ Olá <3
 
 Introdução da história
 
-Desenvolvimento... (erro grave)
+Desenvolvimento...
 
 Conclusão
