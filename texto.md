@@ -4,5 +4,6 @@ Olá <3
 Introdução da história
 
 Desenvolvimento...
+Agora arrumamos o bug, tudo pampa
 
 Conclusão ajustada, tudo certo 
